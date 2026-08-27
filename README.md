@@ -1,5 +1,5 @@
 <p align="center">
-	<img width="211" height="91" alt="image" src="https://avatars.githubusercontent.com/u/136235211?v=4" />
+	<img width="300" height="140" alt="image" src="https://avatars.githubusercontent.com/u/136235211?v=4" />
 </p>
 
 # Personal fastfetch config
